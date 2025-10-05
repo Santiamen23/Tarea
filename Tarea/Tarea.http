@@ -1,0 +1,6 @@
+@Tarea_HostAddress = http://localhost:5098
+
+GET {{Tarea_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
